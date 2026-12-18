@@ -1,0 +1,2 @@
+dataset,num_nodes,num_edges,accuracy,total_eval_time_sec,batch_size,threshold
+CTU-13,19976700,19976300,0.8333769341282594,78.94721430000209,16384,

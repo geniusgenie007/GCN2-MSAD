@@ -1,0 +1,2 @@
+dataset,num_nodes,num_edges,accuracy,precision_pos,recall_pos,f1_pos,total_eval_time_sec,batch_size,threshold
+CICIDS2017,2829385,2829328,0.9839848589004324,0.9419682535273859,0.9785705397670406,0.9599206071922313,13.456523199998628,16384,

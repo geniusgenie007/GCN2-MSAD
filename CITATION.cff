@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article."
+title: "Graph-based detection of multi-step attacks using graph convolutional networks: research software"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: Shaukat
+    given-names: Syed Usman
+  - family-names: Khan
+    given-names: Saad
+  - family-names: Parkinson
+    given-names: Simon
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Shaukat
+      given-names: Syed Usman
+    - family-names: Khan
+      given-names: Saad
+    - family-names: Parkinson
+      given-names: Simon
+  title: "Graph-based detection of multi-step attacks using graph convolutional networks"
+  journal: "Journal of Information Security and Applications"
+  volume: 99
+  start: 104447
+  year: 2026
+  doi: "10.1016/j.jisa.2026.104447"
+  url: "https://doi.org/10.1016/j.jisa.2026.104447"

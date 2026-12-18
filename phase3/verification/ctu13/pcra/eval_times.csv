@@ -1,0 +1,2 @@
+dataset,num_nodes,num_edges,accuracy,precision_pos,recall_pos,f1_pos,total_eval_time_sec,batch_size,threshold
+CTU-13,19976700,19976300,0.8328776524651219,0.08766905851576169,0.6918005212514532,0.15561736327655223,45.180078199999116,16384,

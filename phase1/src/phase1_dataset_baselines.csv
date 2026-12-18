@@ -1,0 +1,3 @@
+dataset,accuracy,macro_f1
+CICIDS2017,0.81,0.79
+CTU-13,0.81,0.78

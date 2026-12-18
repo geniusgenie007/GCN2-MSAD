@@ -1,0 +1,39 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.env
+.env.*
+# Raw inputs and generated graph artefacts
+/phase1/data/kg_raw/*
+!/phase1/data/kg_raw/.gitkeep
+/phase3/data/ctu13/raw/*
+!/phase3/data/ctu13/raw/.gitkeep
+/phase3/data/cicids2017/raw/*
+!/phase3/data/cicids2017/raw/.gitkeep
+/phase3/data/flows/*
+!/phase3/data/flows/.gitkeep
+/phase3/data/**/_graph.pt
+/phase3/data/**/*_graph.pt
+/phase3/data/graphs_getrans_pp/
+*.pickle
+*.pkl
+*.checkpoint.pth
+# Legacy/private material and large local results
+/phase2/
+/gcn2-base/
+/phase3/runs/
+**/whole_graph_probs.csv
+**/*_val_probs.csv
+**/REVISIT.md
+**/GCN2_REVISIT_PRIVATE.md
+*.zip
+*.tar
+*.tar.gz
+# Local OS files
+Thumbs.db
+.DS_Store

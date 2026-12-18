@@ -80,6 +80,16 @@ Set-Location phase3/src
 
 These release wrappers are intended for evaluation, not automatic retraining or graph generation. The individual evaluator commands in the reproducibility guide were verified using the retained graphs; the new wrappers have been syntax-checked but not run end to end. By default, the evaluations use argmax. They evaluate all graph nodes, not an independently held-out test set.
 
+## Dataset Availability
+
+The prepared datasets and experimental graph artefacts are permanently archived on Zenodo.
+
+- Dataset DOI: https://doi.org/10.5281/zenodo.25366063
+- Associated article: https://doi.org/10.1016/j.jisa.2026.104447
+
+The archive includes the retained Phase-1 knowledge-graph triples, Phase-3 preprocessed flow datasets, graph tensors, dataset attribution and SHA-256 checksums.
+
+
 ## Citation
 
 ```bibtex
